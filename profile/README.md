@@ -19,7 +19,7 @@
 It tests your running APIs, MCP servers and LLM endpoints before attackers do. It works without any AI model, and every finding comes with the request, the response and a `curl` command that reproduces it.
 
 <p>
-  <a href="https://pypi.org/project/chaos-kitten/"><img src="https://img.shields.io/pypi/v/chaos-kitten?style=flat-square&label=pypi&labelColor=1c2233&color=b5d3f5" alt="PyPI version"></a>
+  <a href="https://pypi.org/project/chaos-kitten/"><img src="https://img.shields.io/pypi/v/chaos-kitten?style=flat-square&label=pypi&labelColor=1c2233&color=b5d3f5&cacheSeconds=300" alt="PyPI version"></a>
   <a href="https://www.npmjs.com/package/chaos-kitten"><img src="https://img.shields.io/npm/v/chaos-kitten?style=flat-square&label=npm&labelColor=1c2233&color=b5d3f5" alt="npm version"></a>
   <a href="https://github.com/Last-Neuron/chaos-kitten/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-b5d3f5?style=flat-square&labelColor=1c2233" alt="License: MIT"></a>
 </p>
