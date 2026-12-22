@@ -1,21 +1,6 @@
-# Last Neuron 🧠
+# The Last Neuron's GitHub profile
 
-An independent AI lab building agentic systems that understand people — and protect the software they rely on.
+This repository holds the page people see at [github.com/Last-Neuron](https://github.com/Last-Neuron).
 
-## What we're building
-
-| Project | What it is | Status |
-|---|---|---|
-| **[Bondhu](https://bondhu.tech)** | An AI companion that learns your personality and grows into your digital twin | Web app · private repo |
-| **[Chaos Kitten](https://github.com/Last-Neuron/chaos-kitten)** 🐱 | Agentic security tester that reasons about your API and breaks it before attackers do | Open source · MIT |
-
-## What we work on
-- Digital twins and behavioural modelling
-- Agentic AI and autonomous testing
-- Security for AI-built software
-
-## Get involved
-Chaos Kitten is beginner-friendly: payloads, attack profiles, docs and tests are all open for contributions.
-See the [contributing guide](https://github.com/Last-Neuron/chaos-kitten/blob/main/CONTRIBUTING.md).
-
-📫 support@bondhu.tech
+- The page is [`profile/README.md`](profile/README.md).
+- Its pictures are in [`profile/assets`](profile/assets), each in a light and a dark version. The words in them are drawn as shapes, so no font is needed.
