@@ -1,12 +1,8 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" width="100%" alt="The Last Neuron, an independent AI lab">
+    <img src="assets/banner-light.svg" width="100%" alt="The Last Neuron. Built with our last neuron.">
   </picture>
-</p>
-
-<p align="center">
-  We build agentic systems that understand people, and protect the software they rely on.
 </p>
 
 ## Chaos Kitten
