@@ -51,6 +51,6 @@ An AI companion for adults that adapts to your personality and remembers some of
 
 ## Get involved
 
-- **Contribute:** Chaos Kitten takes anything from a typo fix to a new check. Start with the [contributing guide](https://github.com/Last-Neuron/chaos-kitten/blob/main/CONTRIBUTING.md).
+- **Contribute:** Chaos Kitten takes anything from a typo fix to a new check. Start with the [contributing guide](https://github.com/Last-Neuron/chaos-kitten?tab=contributing-ov-file#readme).
 - **Ask or suggest:** [Discussions](https://github.com/Last-Neuron/chaos-kitten/discussions) is open to everyone.
 - **Found a security hole in it?** Please [report it privately](https://github.com/Last-Neuron/chaos-kitten/security/advisories/new).
